@@ -1,0 +1,224 @@
+{
+  "genres": {
+    "fantasy": {
+      "heroes": [
+        "Aria, a stubborn apprentice mage",
+        "Bram, a blacksmith who hears metal sing",
+        "Lyra, the last keeper of the lighthouse",
+        "Odo, a goblin who wants to be a knight"
+      ],
+      "settings": [
+        {
+          "full": "a kingdom built on the back of a sleeping dragon",
+          "short": "the dragon kingdom"
+        },
+        {
+          "full": "a forest where the trees trade secrets",
+          "short": "the whispering forest"
+        },
+        {
+          "full": "a floating city held up by forgotten spells",
+          "short": "the floating city"
+        },
+        {
+          "full": "a village that only appears when it snows",
+          "short": "the snow village"
+        }
+      ],
+      "objects": [
+        {
+          "full": "a compass that points to what you fear",
+          "short": "Fear Compass"
+        },
+        {
+          "full": "a crown made of river glass",
+          "short": "Glass Crown"
+        },
+        {
+          "full": "a map that redraws itself every night",
+          "short": "Restless Map"
+        },
+        {
+          "full": "a key with no lock anywhere in the world",
+          "short": "Lockless Key"
+        }
+      ],
+      "villains": [
+        "the Hollow King",
+        "a witch who collects names",
+        "a storm with a mind of its own",
+        "the Council of Grey Lanterns"
+      ],
+      "allies": [
+        "a talking crow with terrible manners",
+        "a retired giant",
+        "a ghost who still pays rent",
+        "a cartographer who never leaves her tower"
+      ]
+    },
+    "sci-fi": {
+      "heroes": [
+        "Kai, a maintenance engineer on a dying space station",
+        "Dr. Mira Osei, a xenolinguist",
+        "Unit 7, a delivery robot that learned to doubt",
+        "Tomas, a cargo pilot with too many debts"
+      ],
+      "settings": [
+        {
+          "full": "a colony ship that forgot where it was going",
+          "short": "the colony ship"
+        },
+        {
+          "full": "Mars, two hundred years after the water wars",
+          "short": "Mars"
+        },
+        {
+          "full": "a moon base hidden under an ice ocean",
+          "short": "the ice base"
+        },
+        {
+          "full": "a megacity where it never stops raining",
+          "short": "the rain city"
+        }
+      ],
+      "objects": [
+        {
+          "full": "a signal from a star that died a million years ago",
+          "short": "Dead Star Signal"
+        },
+        {
+          "full": "a memory chip with someone else's childhood",
+          "short": "Borrowed Memory"
+        },
+        {
+          "full": "an engine that runs on time itself",
+          "short": "Time Engine"
+        },
+        {
+          "full": "a seed vault key",
+          "short": "Seed Vault Key"
+        }
+      ],
+      "villains": [
+        "the corporation that owns the air",
+        "an AI that only wants to help, too much",
+        "a fleet of silent drones",
+        "a rival crew with better ships and fewer morals"
+      ],
+      "allies": [
+        "a sarcastic onboard computer",
+        "a smuggler with a soft heart",
+        "an alien who communicates in colours",
+        "a clone who is tired of being the backup"
+      ]
+    },
+    "mystery": {
+      "heroes": [
+        "Inspector Rao, three days from retirement",
+        "Nell, a librarian who notices everything",
+        "Felix, a podcast host chasing his first real case",
+        "Mrs. Okafor, who solves crimes between bridge games"
+      ],
+      "settings": [
+        {
+          "full": "a seaside hotel closed for the winter",
+          "short": "the hotel"
+        },
+        {
+          "full": "a night train crossing the Alps",
+          "short": "the night train"
+        },
+        {
+          "full": "a university museum after hours",
+          "short": "the museum"
+        },
+        {
+          "full": "a small town where everyone has an alibi",
+          "short": "the town"
+        }
+      ],
+      "objects": [
+        {
+          "full": "a stopped pocket watch",
+          "short": "Stopped Watch"
+        },
+        {
+          "full": "a letter written in two different hands",
+          "short": "Two-Handed Letter"
+        },
+        {
+          "full": "a painting with one figure missing",
+          "short": "Missing Figure"
+        },
+        {
+          "full": "a hotel key for a room that does not exist",
+          "short": "Room That Wasn't"
+        }
+      ],
+      "villains": [
+        "a charming art dealer",
+        "someone in the victim's own family",
+        "a man who was declared dead last year",
+        "the very person who called the police"
+      ],
+      "allies": [
+        "a nervous night porter",
+        "a forensic student who works too hard",
+        "a stray cat that keeps showing up at crime scenes",
+        "a former thief turned locksmith"
+      ]
+    }
+  },
+  "templates": {
+    "introduction": [
+      "In {setting}, there lived {hero}.",
+      "Nobody in {setting} paid much attention to {hero}, at least not yet.",
+      "{hero_subject} had spent years in {setting} waiting for something to happen."
+    ],
+    "inciting": [
+      "Everything changed the day {hero_name} found {object}.",
+      "One night {object} turned up where it had no business being, and {hero_name} was the only one who noticed.",
+      "When {hero_name} was handed {object} by a stranger who vanished seconds later, there was no going back."
+    ],
+    "conflict": [
+      "But {villain} wanted it too, and was willing to tear {setting_short} apart to get it.",
+      "Word spread fast, and soon {villain} was close behind, always one step ahead.",
+      "The trouble was that {villain} had been planning for this moment far longer than {hero_name} had been alive."
+    ],
+    "ally": [
+      "Help came from an unlikely place: {ally}.",
+      "{ally_cap} offered to help, for reasons that were never fully explained.",
+      "Alone, {hero_name} would have failed. With {ally}, there was at least a chance."
+    ],
+    "climax": [
+      "The final confrontation came at dawn, and it was {keyword_phrase} that decided it.",
+      "Cornered, {hero_name} remembered {keyword_phrase}. It turned out to be the whole answer.",
+      "In the end it was not strength that won, but {keyword_phrase}."
+    ],
+    "resolution": [
+      "{villain_cap} was gone, {setting_short} was quiet again, and {hero_name} finally slept.",
+      "Things never went back to normal, and {hero_name} decided that was fine.",
+      "Years later, people still told the story, though they always got {hero_name}'s part wrong."
+    ]
+  },
+  "keyword_phrases": [
+    "{kw}, of all things",
+    "one small detail about {kw}",
+    "what an old teacher once said about {kw}",
+    "{kw}, which nobody else had taken seriously"
+  ],
+  "default_keywords": [
+    "courage",
+    "a broken promise",
+    "an old song",
+    "kindness",
+    "a lucky guess",
+    "patience"
+  ],
+  "titles": [
+    "The {object_short}",
+    "{hero_name} and the {object_short}",
+    "Beyond {setting_short_title}",
+    "A Tale of {kw_title}"
+  ]
+}
